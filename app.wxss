@@ -1,0 +1,89 @@
+page {
+  --primary: #6b8dd6;
+  --primary-dark: #5b7ec4;
+  --primary-light: #a8c0ff;
+  --bg: #e8eeff;
+  --card: #ffffff;
+  --text: #2d3142;
+  --text-muted: #8e9aaf;
+  --sunny: #ffd166;
+  --cloudy: #a8c0ff;
+  --rainy: #7b9acc;
+  --storm: #5b7ec4;
+
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  font-size: 28rpx;
+  line-height: 1.6;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.container {
+  padding: 32rpx;
+  padding-bottom: 48rpx;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 8rpx 32rpx rgba(107, 141, 214, 0.12);
+}
+
+.card-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 16rpx;
+}
+
+.card-desc {
+  font-size: 26rpx;
+  color: var(--text-muted);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6b8dd6, #5b7ec4);
+  color: #fff;
+  border: none;
+  border-radius: 48rpx;
+  padding: 24rpx 48rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+}
+
+.btn-primary::after {
+  border: none;
+}
+
+.btn-secondary {
+  background: #f0f4ff;
+  color: var(--primary-dark);
+  border: none;
+  border-radius: 48rpx;
+  padding: 20rpx 40rpx;
+  font-size: 28rpx;
+}
+
+.btn-secondary::after {
+  border: none;
+}
+
+.tag {
+  display: inline-block;
+  padding: 8rpx 20rpx;
+  border-radius: 24rpx;
+  font-size: 24rpx;
+  margin-right: 12rpx;
+  margin-bottom: 12rpx;
+}
+
+.privacy-tip {
+  text-align: center;
+  font-size: 22rpx;
+  color: var(--text-muted);
+  padding: 24rpx 0;
+}

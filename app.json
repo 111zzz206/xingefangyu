@@ -1,0 +1,64 @@
+{
+  "pages": [
+    "pages/launch/launch",
+    "pages/web-demo/web-demo",
+    "pages/index/index",
+    "pages/diary/diary",
+    "pages/chat/chat",
+    "pages/relax/relax",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#6B8DD6",
+    "navigationBarTitleText": "情绪气象站",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#E8EEFF",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8E9AAF",
+    "selectedColor": "#5B7EC4",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "气象台",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home-active.png"
+      },
+      {
+        "pagePath": "pages/diary/diary",
+        "text": "情绪日记",
+        "iconPath": "images/record.png",
+        "selectedIconPath": "images/record-active.png"
+      },
+      {
+        "pagePath": "pages/chat/chat",
+        "text": "AI树洞",
+        "iconPath": "images/chat.png",
+        "selectedIconPath": "images/chat-active.png"
+      },
+      {
+        "pagePath": "pages/relax/relax",
+        "text": "减压乐园",
+        "iconPath": "images/relax.png",
+        "selectedIconPath": "images/relax-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "images/stats.png",
+        "selectedIconPath": "images/stats-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "permission": {
+    "scope.record": {
+      "desc": "用于语音记录情绪日记"
+    }
+  }
+}
